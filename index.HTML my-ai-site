@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Твой агент Айка</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #f9f5ef 0%, #f2ebe4 100%);
+      color: #333;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background-attachment: fixed;
+      animation: fadeIn 1.5s ease;
+    }
+    header {
+      padding: 80px 20px 20px;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+      color: #b57d4f;
+      letter-spacing: 0.5px;
+      animation: float 4s ease-in-out infinite;
+    }
+    p {
+      font-size: 1.15em;
+      line-height: 1.7em;
+      margin: 15px auto 30px;
+      max-width: 640px;
+      color: #444;
+    }
+    .buttons {
+      margin-top: 40px;
+    }
+    a.button {
+      display: inline-block;
+      background: #b57d4f;
+      color: white;
+      padding: 13px 28px;
+      margin: 10px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+    a.button:hover {
+      transform: scale(1.07);
+      background: #a46d41;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    footer {
+      margin-top: 70px;
+      padding: 25px;
+      font-size: 0.9em;
+      color: #777;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Твой агент Айка</h1>
+    <p>Помогает создавать контент, оформлять партнёрки и объясняет сложное простыми словами.<br>
+    Ты — вдохновение, Айка — системность и забота 🌿</p>
+    <div class="buttons">
+      <a href="#" class="button">🚀 Запустить Айку</a>
+      <a href="#" class="button">💛 Поддержать проект</a>
+    </div>
+  </header>
+
+  <footer>
+    © 2025 Агент-Ассистент Айка | Планета / путь к нейросетям
+  </footer>
+</body>
+</html>
